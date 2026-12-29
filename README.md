@@ -1,6 +1,6 @@
 # Student Grade Statistics (CSV Processor)
 
-A modular C program that reads student grades from a CSV file and computes basic statistical metrics without using global variables.
+A modular C program that reads student grades from a CSV file and computes basic statistical metrics.
 
 ## Project Structure
 
