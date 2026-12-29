@@ -52,3 +52,4 @@ Each line in the CSV file should contain a student name followed by a comma and 
     Alice,85
     Bob,40
     Charlie,92
+*Note: Empty lines and invalid rows (missing a student name or missing a grade) are automatically ignored during parsing.*
